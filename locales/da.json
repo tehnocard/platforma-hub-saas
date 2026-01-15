@@ -1,0 +1,117 @@
+{
+  "common": {
+    "welcome": "Velkommen",
+    "loading": "Indlæser...",
+    "error": "Fejl",
+    "success": "Succes",
+    "save": "Gem",
+    "cancel": "Annuller",
+    "delete": "Slet",
+    "edit": "Rediger",
+    "close": "Luk",
+    "confirm": "Bekræft",
+    "search": "Søg",
+    "filter": "Filter",
+    "export": "Eksporter",
+    "import": "Importer",
+    "refresh": "Opdater",
+    "back": "Tilbage",
+    "next": "Næste",
+    "previous": "Forrige",
+    "submit": "Indsend",
+    "reset": "Nulstil",
+    "clear": "Ryd"
+  },
+  "admin": {
+    "title": "Adminpanel",
+    "dashboard": {
+      "title": "Dashboard",
+      "totalClients": "Samlet antal kunder",
+      "activeClients": "Aktive kunder",
+      "pendingClients": "Afventende kunder",
+      "totalRevenue": "Samlet indtægt"
+    },
+    "beneficiaries": {
+      "title": "Begunstigede",
+      "addNew": "Tilføj ny begunstiget",
+      "companyName": "Firmanavn",
+      "beneficiaryId": "Begunstiget-ID",
+      "status": "Status",
+      "createdAt": "Oprettet",
+      "actions": "Handlinger"
+    },
+    "platforms": {
+      "title": "Platforme",
+      "domain": "Domæne",
+      "platformId": "Platform-ID",
+      "language": "Sprog",
+      "expiryDate": "Udløbsdato",
+      "whiteLabel": "White Label"
+    },
+    "platformModules": {
+      "title": "Platformmoduler",
+      "moduleName": "Modulnavn",
+      "isActive": "Aktiv",
+      "activatedAt": "Aktiveret"
+    },
+    "platformClients": {
+      "title": "Platformkunder",
+      "clientName": "Kundenavn",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "company": "Firma"
+    }
+  },
+  "registration": {
+    "title": "Begunstiget registrering",
+    "companyName": "Firmanavn",
+    "companyNamePlaceholder": "Indtast firmanavn",
+    "companyIdPrefix": "Firma-ID-præfiks (2 bogstaver)",
+    "companyIdPrefixPlaceholder": "F.eks.: AB",
+    "language": "Sprog",
+    "languageSelect": "Vælg sprog",
+    "submit": "Registrer begunstiget",
+    "success": "Begunstiget er registreret!",
+    "error": "Fejl ved registrering af begunstiget"
+  },
+  "platform": {
+    "welcome": "Velkommen til din platform!",
+    "selectModule": "Vælg en modul fra sidepanelet for at komme i gang.",
+    "statusLabel": "Status",
+    "domain": "Domæne",
+    "platformId": "Platform-ID",
+    "language": "Sprog",
+    "settings": {
+      "title": "Platformindstillinger",
+      "companyInfo": "Firmainformation",
+      "domain": "Domæne",
+      "domainPlaceholder": "eksempel.com",
+      "language": "Platformsprog",
+      "logo": "Platformlogo",
+      "uploadLogo": "Upload logo",
+      "logoDescription": "Dette logo vil blive brugt på hele platformen. Understøttede formater: PNG, JPG, SVG.",
+      "modules": "Aktive moduler",
+      "clients": "Kunder",
+      "affiliates": "Affiliates",
+      "invoices": "Fakturaer",
+      "save": "Gem ændringer",
+      "noLogo": "Ingen logo",
+      "logoDimensions": "Anbefalet: 512x512px",
+      "selectLogo": "Vælg logo",
+      "changeLogo": "Skift logo",
+      "selectedFile": "Valgt fil",
+      "maxFileSize": "Maksimal størrelse: 5MB",
+      "recommendedDimensions": "Anbefalede dimensioner: 512x512 pixels",
+      "squareFormat": "Kvadratisk format anbefales for bedste udseende",
+      "specifications": "Specifikationer:",
+      "domainHelper": "Platform-ID vil blive automatisk regenereret baseret på det nye domæne",
+      "languageHelper": "Valgt sprog vil blive brugt over hele platformen"
+    },
+    "sidebar": {
+      "settings": "Platformindstillinger",
+      "clients": "Kunder",
+      "affiliates": "Partners",
+      "invoices": "Fakturaer"
+    }
+  }
+}

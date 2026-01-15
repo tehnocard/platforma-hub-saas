@@ -1,0 +1,76 @@
+{
+  "common": {
+    "welcome": "欢迎",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "confirm": "确认"
+  },
+  "platform": {
+    "welcome": "欢迎来到您的平台！",
+    "selectModule": "从侧边栏选择一个模块开始。",
+    "statusLabel": "状态",
+    "domain": "域名",
+    "platformId": "平台ID",
+    "language": "语言",
+    "settings": {
+      "title": "平台设置",
+      "domain": "平台域名",
+      "domainPlaceholder": "example.com",
+      "domainHelper": "平台ID将根据新域名自动生成",
+      "language": "平台语言",
+      "languageHelper": "所选语言将在整个平台中使用",
+      "logo": "平台Logo",
+      "logoDescription": "此Logo将在整个平台中使用。支持的格式：PNG、JPG、SVG。",
+      "noLogo": "无Logo",
+      "logoDimensions": "建议：512x512像素",
+      "selectLogo": "选择Logo",
+      "changeLogo": "更改Logo",
+      "selectedFile": "已选文件",
+      "specifications": "技术规格：",
+      "maxFileSize": "最大大小：5MB",
+      "recommendedDimensions": "建议尺寸：512x512像素",
+      "squareFormat": "建议使用正方形格式以获得最佳外观",
+      "activeModules": "活跃模块",
+      "save": "保存更改",
+      "saved": "设置已保存！"
+    },
+    "sidebar": {
+      "settings": "平台设置",
+      "clients": "客户",
+      "affiliates": "合作伙伴",
+      "invoices": "发票"
+    },
+    "statuses": {
+      "active": "活跃",
+      "pending": "待处理",
+      "expired": "已过期",
+      "cancelled": "已取消"
+    },
+    "whiteLabel": {
+      "title": "白标高级版",
+      "description": "白标功能（自定义Logo）仅在高级版计划中可用。使用您的品牌定制平台，打造专业形象。",
+      "benefits": "高级版优势：",
+      "benefit1": "所有部分的自定义Logo",
+      "benefit2": "完整的平台品牌化",
+      "benefit3": "自己的域名",
+      "benefit4": "自定义颜色和样式",
+      "benefit5": "增强客户信任",
+      "contactSupport": "联系支持进行升级"
+    }
+  },
+  "admin": {
+    "title": "管理面板",
+    "dashboard": {
+      "title": "仪表板",
+      "totalClients": "客户总数",
+      "activeClients": "活跃客户",
+      "clientsList": "客户列表"
+    }
+  }
+}

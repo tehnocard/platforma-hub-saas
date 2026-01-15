@@ -1,0 +1,76 @@
+{
+  "common": {
+    "welcome": "Tervetuloa",
+    "loading": "Ladataan...",
+    "error": "Virhe",
+    "success": "Onnistui",
+    "save": "Tallenna",
+    "cancel": "Peruuta",
+    "delete": "Poista",
+    "edit": "Muokkaa",
+    "close": "Sulje",
+    "confirm": "Vahvista"
+  },
+  "platform": {
+    "welcome": "Tervetuloa alustallesi!",
+    "selectModule": "Valitse moduuli sivupalkista aloittaaksesi.",
+    "statusLabel": "Tila",
+    "domain": "Verkkotunnus",
+    "platformId": "Alusta-ID",
+    "language": "Kieli",
+    "settings": {
+      "title": "Alustan asetukset",
+      "domain": "Alustan verkkotunnus",
+      "domainPlaceholder": "esimerkki.com",
+      "domainHelper": "Alusta-ID luodaan automaattisesti uuden verkkotunnuksen perusteella",
+      "language": "Alustan kieli",
+      "languageHelper": "Valittu kieli käytetään koko alustalla",
+      "logo": "Alustan logo",
+      "logoDescription": "Tätä logoa käytetään koko alustalla. Tuetut muodot: PNG, JPG, SVG.",
+      "noLogo": "Ei logoa",
+      "logoDimensions": "Suositus: 512x512px",
+      "selectLogo": "Valitse logo",
+      "changeLogo": "Vaihda logo",
+      "selectedFile": "Valittu tiedosto",
+      "specifications": "Tekniset tiedot:",
+      "maxFileSize": "Enimmäiskoko: 5MB",
+      "recommendedDimensions": "Suositellut mitat: 512x512 pikseliä",
+      "squareFormat": "Neliömuoto suositeltu optimaalisen ulkoasun saamiseksi",
+      "activeModules": "Aktiiviset moduulit",
+      "save": "Tallenna muutokset",
+      "saved": "Asetukset tallennettu!"
+    },
+    "sidebar": {
+      "settings": "Alustan asetukset",
+      "clients": "Asiakkaat",
+      "affiliates": "Kumppanit",
+      "invoices": "Laskut"
+    },
+    "statuses": {
+      "active": "Aktiivinen",
+      "pending": "Odottaa",
+      "expired": "Vanhentunut",
+      "cancelled": "Peruttu"
+    },
+    "whiteLabel": {
+      "title": "White Label Premium",
+      "description": "White Label -ominaisuus (mukautettu logo) on saatavilla vain Premium-suunnitelmassa. Mukauta alustaa brändilläsi ammattimaiseen ilmeeseen.",
+      "benefits": "Premium-edut:",
+      "benefit1": "Mukautettu logo kaikissa osioissa",
+      "benefit2": "Täydellinen alustan brändäys",
+      "benefit3": "Oma verkkotunnus",
+      "benefit4": "Mukautetut värit ja tyylit",
+      "benefit5": "Parempi asiakasluottamus",
+      "contactSupport": "Ota yhteyttä tukeen päivittääksesi"
+    }
+  },
+  "admin": {
+    "title": "Hallintapaneeli",
+    "dashboard": {
+      "title": "Kojelauta",
+      "totalClients": "Asiakkaita yhteensä",
+      "activeClients": "Aktiiviset asiakkaat",
+      "clientsList": "Asiakasluettelo"
+    }
+  }
+}

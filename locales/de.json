@@ -1,0 +1,147 @@
+{
+  "platform": {
+    "welcome": "Willkommen auf Ihrer Plattform!",
+    "selectModule": "Wählen Sie ein Modul aus der Seitenleiste, um zu beginnen.",
+    "domain": "Domain",
+    "platformId": "Plattform-ID",
+    "language": "Sprache",
+    "statusLabel": "Status",
+    "loading": "Plattform wird geladen...",
+    "saving": "Wird gespeichert...",
+    "notFound": "Plattform nicht gefunden",
+    "searchedId": "Gesuchte ID:",
+    "errorDetails": "Fehlerdetails:",
+    "necessaryChecks": "Notwendige Überprüfungen:",
+    "rlsCheck": "Überprüfen Sie, ob die Tabelle platform_template RLS (Row Level Security) aktiviert hat",
+    "envCheck": "Überprüfen Sie, ob die Umgebungsvariablen in Vercel korrekt konfiguriert sind",
+    "platformExistsCheck": "Überprüfen Sie, ob die Plattform in Supabase mit der genauen ID existiert:",
+    "consoleCheck": "Öffnen Sie die Konsole (F12) für weitere technische Details",
+    "header": {
+      "accountSettings": "Kontoeinstellungen"
+    },
+    "sidebar": {
+      "settings": "Plattformeinstellungen",
+      "modules": "Module",
+      "clients": "Kunden",
+      "affiliates": "Partner",
+      "invoices": "Rechnungen"
+    },
+    "settings": {
+      "title": "Plattformeinstellungen",
+      "companyName": "Firmenname",
+      "domain": "Domain",
+      "domainPlaceholder": "beispiel.com",
+      "domainIdRegeneration": "Die Plattform-ID wird automatisch basierend auf der neuen Domain neu generiert",
+      "language": "Plattformsprache",
+      "languageDescription": "Die ausgewählte Sprache wird auf der gesamten Plattform verwendet",
+      "logo": "Plattform-Logo",
+      "noLogo": "Kein Logo",
+      "logoDimensions": "Empfohlen: 512x512px",
+      "selectLogo": "Logo Auswählen",
+      "changeLogo": "Logo Ändern",
+      "selectedFile": "Ausgewählte Datei",
+      "maxFileSize": "Maximale Größe: 5MB",
+      "recommendedDimensions": "Empfohlene Abmessungen: 512x512 Pixel",
+      "squareFormat": "Quadratisches Format für optimales Erscheinungsbild empfohlen",
+      "logoUpload": "Logo Hochladen",
+      "logoUploading": "Wird hochgeladen...",
+      "logoInfo": "Dieses Logo wird auf der gesamten Plattform verwendet. Akzeptierte Formate: PNG, JPG, SVG.",
+      "modules": "Aktive Module",
+      "modulesDescription": "Module der Plattform aktivieren oder deaktivieren",
+      "save": "Speichern",
+      "saving": "Wird gespeichert...",
+      "cancel": "Abbrechen",
+      "close": "Schließen",
+      "saved": "Die Einstellungen wurden erfolgreich gespeichert!",
+      "errorSaving": "Fehler beim Speichern der Einstellungen.",
+      "invalidFile": "Ungültiger Dateityp. Wir akzeptieren nur PNG, JPG oder SVG.",
+      "fileTooLarge": "Die Datei ist zu groß. Die maximale Größe beträgt 5MB.",
+      "uploadError": "Fehler beim Hochladen des Logos. Bitte versuchen Sie es erneut.",
+      "duplicatePrefix": "Dieses Domain-Präfix wird bereits verwendet. Bitte wählen Sie eine andere Domain."
+    },
+    "statuses": {
+      "active": "Aktiv",
+      "pending": "Ausstehend",
+      "expired": "Abgelaufen",
+      "cancelled": "Storniert"
+    },
+    "columns": {
+      "expiryDate": "Ablaufdatum",
+      "status": "Status",
+      "domainName": "Domainname"
+    },
+    "whiteLabelModal": {
+      "title": "Premium-Funktion: White Label",
+      "subtitle": "Personalisieren Sie die Plattform mit Ihrer Markenidentität",
+      "benefit1": "Benutzerdefiniertes Logo auf der gesamten Plattform",
+      "benefit2": "Vollständig anpassbare Farben und Branding",
+      "benefit3": "Eigener Domain-Name",
+      "benefit4": "Vollständige Entfernung des Hub-SaaS-Brandings",
+      "benefit5": "Erhöhte Glaubwürdigkeit und Professionalität",
+      "upgrade": "Support für Upgrade Kontaktieren",
+      "close": "Schließen"
+    },
+    "accountSettings": {
+      "title": "Kontoeinstellungen",
+      "currentPlan": "Aktueller Plan",
+      "professionalPlan": "Professionell",
+      "expiryDate": "Ablaufdatum",
+      "notSet": "Nicht festgelegt",
+      "expired": "Die Plattform ist abgelaufen! Bitte verlängern Sie Ihr Abonnement.",
+      "receivedInvoices": "Empfangene Rechnungen",
+      "download": "Herunterladen",
+      "close": "Schließen"
+    }
+  },
+  "beneficiary": {
+    "register": {
+      "title": "Begünstigten-Registrierung",
+      "subtitle": "Füllen Sie das Formular aus, um ein neues Konto zu erstellen",
+      "companyName": "Firmenname",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "country": "Land",
+      "language": "Sprache",
+      "whatsapp": "WhatsApp",
+      "submit": "Registrierung Senden",
+      "success": "Registrierung erfolgreich abgeschlossen!"
+    },
+    "status": {
+      "active": "Aktiv",
+      "pending": "Wartend",
+      "cancelled": "Storniert"
+    },
+    "columns": {
+      "expiryDate": "Ablaufdatum",
+      "status": "Status",
+      "domainName": "Domainname"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Admin-Dashboard",
+      "totalClients": "Gesamt Kunden",
+      "clientsList": "Kundenliste"
+    },
+    "beneficiaries": {
+      "title": "Begünstigte"
+    },
+    "platforms": {
+      "title": "Plattformen"
+    },
+    "platformModules": {
+      "title": "Plattform-Module"
+    },
+    "platformClients": {
+      "title": "Plattform-Kunden"
+    }
+  },
+  "common": {
+    "error": "Ein Fehler ist aufgetreten",
+    "success": "Vorgang erfolgreich",
+    "loading": "Wird geladen...",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "close": "Schließen"
+  }
+}

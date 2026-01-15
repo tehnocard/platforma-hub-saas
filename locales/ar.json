@@ -1,0 +1,76 @@
+{
+  "common": {
+    "welcome": "مرحباً",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق",
+    "confirm": "تأكيد"
+  },
+  "platform": {
+    "welcome": "مرحباً بك في منصتك!",
+    "selectModule": "اختر وحدة من الشريط الجانبي للبدء.",
+    "statusLabel": "الحالة",
+    "domain": "النطاق",
+    "platformId": "معرف المنصة",
+    "language": "اللغة",
+    "settings": {
+      "title": "إعدادات المنصة",
+      "domain": "نطاق المنصة",
+      "domainPlaceholder": "example.com",
+      "domainHelper": "سيتم إنشاء معرف المنصة تلقائياً بناءً على النطاق الجديد",
+      "language": "لغة المنصة",
+      "languageHelper": "سيتم استخدام اللغة المحددة في جميع أنحاء المنصة",
+      "logo": "شعار المنصة",
+      "logoDescription": "سيتم استخدام هذا الشعار في جميع أنحاء المنصة. الصيغ المدعومة: PNG، JPG، SVG.",
+      "noLogo": "لا يوجد شعار",
+      "logoDimensions": "موصى به: 512x512 بكسل",
+      "selectLogo": "اختر الشعار",
+      "changeLogo": "تغيير الشعار",
+      "selectedFile": "الملف المحدد",
+      "specifications": "المواصفات الفنية:",
+      "maxFileSize": "الحجم الأقصى: 5MB",
+      "recommendedDimensions": "الأبعاد الموصى بها: 512x512 بكسل",
+      "squareFormat": "يوصى بالشكل المربع للحصول على أفضل مظهر",
+      "activeModules": "الوحدات النشطة",
+      "save": "حفظ التغييرات",
+      "saved": "تم حفظ الإعدادات!"
+    },
+    "sidebar": {
+      "settings": "إعدادات المنصة",
+      "clients": "العملاء",
+      "affiliates": "الشركاء",
+      "invoices": "الفواتير"
+    },
+    "statuses": {
+      "active": "نشط",
+      "pending": "قيد الانتظار",
+      "expired": "منتهي الصلاحية",
+      "cancelled": "ملغى"
+    },
+    "whiteLabel": {
+      "title": "العلامة البيضاء المميزة",
+      "description": "ميزة العلامة البيضاء (الشعار المخصص) متاحة فقط في الخطة المميزة. قم بتخصيص المنصة بعلامتك التجارية لمظهر احترافي.",
+      "benefits": "مزايا الخطة المميزة:",
+      "benefit1": "شعار مخصص في جميع الأقسام",
+      "benefit2": "علامة تجارية كاملة للمنصة",
+      "benefit3": "اسم نطاق خاص بك",
+      "benefit4": "ألوان وأنماط مخصصة",
+      "benefit5": "ثقة محسّنة من العملاء",
+      "contactSupport": "اتصل بالدعم للترقية"
+    }
+  },
+  "admin": {
+    "title": "لوحة الإدارة",
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "totalClients": "إجمالي العملاء",
+      "activeClients": "العملاء النشطون",
+      "clientsList": "قائمة العملاء"
+    }
+  }
+}

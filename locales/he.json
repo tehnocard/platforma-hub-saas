@@ -1,0 +1,76 @@
+{
+  "common": {
+    "welcome": "ברוכים הבאים",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה",
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "close": "סגור",
+    "confirm": "אשר"
+  },
+  "platform": {
+    "welcome": "ברוכים הבאים לפלטפורמה שלך!",
+    "selectModule": "בחר מודול מהסרגל הצדדי כדי להתחיל.",
+    "statusLabel": "סטטוס",
+    "domain": "דומיין",
+    "platformId": "מזהה פלטפורמה",
+    "language": "שפה",
+    "settings": {
+      "title": "הגדרות פלטפורמה",
+      "domain": "דומיין הפלטפורמה",
+      "domainPlaceholder": "example.com",
+      "domainHelper": "מזהה הפלטפורמה ייווצר אוטומטית על סמך הדומיין החדש",
+      "language": "שפת הפלטפורמה",
+      "languageHelper": "השפה שנבחרה תשמש בכל הפלטפורמה",
+      "logo": "לוגו הפלטפורמה",
+      "logoDescription": "לוגו זה ישמש בכל הפלטפורמה. פורמטים נתמכים: PNG, JPG, SVG.",
+      "noLogo": "אין לוגו",
+      "logoDimensions": "מומלץ: 512x512 פיקסלים",
+      "selectLogo": "בחר לוגו",
+      "changeLogo": "שנה לוגו",
+      "selectedFile": "קובץ נבחר",
+      "specifications": "מפרט טכני:",
+      "maxFileSize": "גודל מקסימלי: 5MB",
+      "recommendedDimensions": "מידות מומלצות: 512x512 פיקסלים",
+      "squareFormat": "פורמט מרובע מומלץ למראה אופטימלי",
+      "activeModules": "מודולים פעילים",
+      "save": "שמור שינויים",
+      "saved": "ההגדרות נשמרו!"
+    },
+    "sidebar": {
+      "settings": "הגדרות פלטפורמה",
+      "clients": "לקוחות",
+      "affiliates": "שותפים",
+      "invoices": "חשבוניות"
+    },
+    "statuses": {
+      "active": "פעיל",
+      "pending": "ממתין",
+      "expired": "פג תוקף",
+      "cancelled": "בוטל"
+    },
+    "whiteLabel": {
+      "title": "White Label פרמיום",
+      "description": "תכונת White Label (לוגו מותאם אישית) זמינה רק בתוכנית פרמיום. התאם אישית את הפלטפורמה עם המותג שלך למראה מקצועי.",
+      "benefits": "יתרונות פרמיום:",
+      "benefit1": "לוגו מותאם אישית בכל הסעיפים",
+      "benefit2": "מיתוג מלא של הפלטפורמה",
+      "benefit3": "שם דומיין משלך",
+      "benefit4": "צבעים וסגנונות מותאמים אישית",
+      "benefit5": "אמון מוגבר של לקוחות",
+      "contactSupport": "צור קשר עם התמיכה לשדרוג"
+    }
+  },
+  "admin": {
+    "title": "פאנל ניהול",
+    "dashboard": {
+      "title": "לוח בקרה",
+      "totalClients": "סך הלקוחות",
+      "activeClients": "לקוחות פעילים",
+      "clientsList": "רשימת לקוחות"
+    }
+  }
+}

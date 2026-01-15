@@ -1,0 +1,113 @@
+{
+  "common": {
+    "welcome": "Välkommen",
+    "loading": "Laddar...",
+    "error": "Fel",
+    "success": "Framgång",
+    "save": "Spara",
+    "cancel": "Avbryt",
+    "delete": "Radera",
+    "edit": "Redigera",
+    "close": "Stäng",
+    "confirm": "Bekräfta",
+    "search": "Sök",
+    "filter": "Filter",
+    "export": "Exportera",
+    "import": "Importera",
+    "refresh": "Uppdatera",
+    "back": "Tillbaka",
+    "next": "Nästa",
+    "previous": "Föregående",
+    "submit": "Skicka",
+    "reset": "Återställ",
+    "clear": "Rensa"
+  },
+  "admin": {
+    "title": "Adminpanel",
+    "dashboard": {
+      "title": "Instrumentpanel",
+      "totalClients": "Totalt antal kunder",
+      "activeClients": "Aktiva kunder",
+      "pendingClients": "Väntande kunder",
+      "totalRevenue": "Total intäkt"
+    },
+    "beneficiaries": {
+      "title": "Förmånstagare",
+      "addNew": "Lägg till ny förmånstagare",
+      "companyName": "Företagsnamn",
+      "beneficiaryId": "Förmånstagare-ID",
+      "status": "Status",
+      "createdAt": "Skapad",
+      "actions": "Åtgärder"
+    },
+    "platforms": {
+      "title": "Plattformar",
+      "domain": "Domän",
+      "platformId": "Plattforms-ID",
+      "language": "Språk",
+      "expiryDate": "Utgångsdatum",
+      "whiteLabel": "White Label"
+    },
+    "platformModules": {
+      "title": "Plattformsmoduler",
+      "moduleName": "Modulnamn",
+      "isActive": "Aktiv",
+      "activatedAt": "Aktiverad"
+    },
+    "platformClients": {
+      "title": "Plattformskunder",
+      "clientName": "Kundnamn",
+      "email": "E-post",
+      "phone": "Telefon",
+      "company": "Företag"
+    }
+  },
+  "registration": {
+    "title": "Förmånstagarregistrering",
+    "companyName": "Företagsnamn",
+    "companyNamePlaceholder": "Ange företagsnamn",
+    "companyIdPrefix": "Företags-ID-prefix (2 bokstäver)",
+    "companyIdPrefixPlaceholder": "T.ex.: AB",
+    "language": "Språk",
+    "languageSelect": "Välj språk",
+    "submit": "Registrera förmånstagare",
+    "success": "Förmånstagare har registrerats!",
+    "error": "Fel vid registrering av förmånstagare"
+  },
+  "platform": {
+    "welcome": "Välkommen till din plattform!",
+    "selectModule": "Välj en modul från sidofältet för att komma igång.",
+    "statusLabel": "Status",
+    "domain": "Domän",
+    "platformId": "Plattforms-ID",
+    "language": "Språk",
+    "settings": {
+      "title": "Plattformsinställningar",
+      "companyInfo": "Företagsinformation",
+      "domain": "Domän",
+      "domainPlaceholder": "exempel.com",
+      "language": "Plattformsspråk",
+      "logo": "Plattformslogotyp",
+      "uploadLogo": "Ladda upp logotyp",
+      "logoDescription": "Denna logotyp kommer att användas över hela plattformen. Format som stöds: PNG, JPG, SVG.",
+      "modules": "Aktiva moduler",
+      "clients": "Kunder",
+      "noLogo": "Ingen logotyp",
+      "logoDimensions": "Rekommenderat: 512x512px",
+      "selectLogo": "Välj logotyp",
+      "changeLogo": "Ändra logotyp",
+      "selectedFile": "Vald fil",
+      "maxFileSize": "Maximal storlek: 5MB",
+      "recommendedDimensions": "Rekommenderade dimensioner: 512x512 pixlar",
+      "squareFormat": "Kvadratiskt format rekommenderas för bästa utseende",
+      "specifications": "Specifikationer:",
+      "languageHelper": "Valt språk kommer att användas över hela plattformen"
+    },
+    "sidebar": {
+      "settings": "Plattformsinställningar",
+      "clients": "Kunder",
+      "affiliates": "Partners",
+      "invoices": "Fakturor"
+    }
+  }
+}

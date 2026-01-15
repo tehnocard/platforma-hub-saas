@@ -1,0 +1,76 @@
+{
+  "common": {
+    "welcome": "Welkom",
+    "loading": "Laden...",
+    "error": "Fout",
+    "success": "Succes",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "close": "Sluiten",
+    "confirm": "Bevestigen"
+  },
+  "platform": {
+    "welcome": "Welkom op uw platform!",
+    "selectModule": "Selecteer een module uit de zijbalk om te beginnen.",
+    "statusLabel": "Status",
+    "domain": "Domein",
+    "platformId": "Platform-ID",
+    "language": "Taal",
+    "settings": {
+      "title": "Platforminstellingen",
+      "domain": "Platformdomein",
+      "domainPlaceholder": "voorbeeld.com",
+      "domainHelper": "Platform-ID wordt automatisch gegenereerd op basis van het nieuwe domein",
+      "language": "Platformtaal",
+      "languageHelper": "De geselecteerde taal wordt gebruikt op het hele platform",
+      "logo": "Platformlogo",
+      "logoDescription": "Dit logo wordt gebruikt op het hele platform. Ondersteunde formaten: PNG, JPG, SVG.",
+      "noLogo": "Geen logo",
+      "logoDimensions": "Aanbevolen: 512x512px",
+      "selectLogo": "Selecteer logo",
+      "changeLogo": "Logo wijzigen",
+      "selectedFile": "Geselecteerd bestand",
+      "specifications": "Specificaties:",
+      "maxFileSize": "Maximale grootte: 5MB",
+      "recommendedDimensions": "Aanbevolen afmetingen: 512x512 pixels",
+      "squareFormat": "Vierkant formaat aanbevolen voor optimale weergave",
+      "activeModules": "Actieve modules",
+      "save": "Wijzigingen opslaan",
+      "saved": "Instellingen opgeslagen!"
+    },
+    "sidebar": {
+      "settings": "Platforminstellingen",
+      "clients": "Klanten",
+      "affiliates": "Partners",
+      "invoices": "Facturen"
+    },
+    "statuses": {
+      "active": "Actief",
+      "pending": "In afwachting",
+      "expired": "Verlopen",
+      "cancelled": "Geannuleerd"
+    },
+    "whiteLabel": {
+      "title": "White Label Premium",
+      "description": "White Label-functie (aangepast logo) is alleen beschikbaar in het Premium-plan. Pas het platform aan met uw merk voor een professionele uitstraling.",
+      "benefits": "Premium voordelen:",
+      "benefit1": "Aangepast logo in alle secties",
+      "benefit2": "Volledige platformbranding",
+      "benefit3": "Eigen domeinnaam",
+      "benefit4": "Aangepaste kleuren en stijlen",
+      "benefit5": "Verhoogd klantvertrouwen",
+      "contactSupport": "Neem contact op met ondersteuning om te upgraden"
+    }
+  },
+  "admin": {
+    "title": "Beheerderspaneel",
+    "dashboard": {
+      "title": "Dashboard",
+      "totalClients": "Totaal aantal klanten",
+      "activeClients": "Actieve klanten",
+      "clientsList": "Klantenlijst"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "common": {
+    "welcome": "ようこそ",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "close": "閉じる",
+    "confirm": "確認"
+  },
+  "platform": {
+    "welcome": "プラットフォームへようこそ！",
+    "selectModule": "サイドバーからモジュールを選択して開始してください。",
+    "statusLabel": "ステータス",
+    "domain": "ドメイン",
+    "platformId": "プラットフォームID",
+    "language": "言語",
+    "settings": {
+      "title": "プラットフォーム設定",
+      "domain": "プラットフォームドメイン",
+      "domainPlaceholder": "example.com",
+      "domainHelper": "プラットフォームIDは新しいドメインに基づいて自動的に生成されます",
+      "language": "プラットフォーム言語",
+      "languageHelper": "選択した言語はプラットフォーム全体で使用されます",
+      "logo": "プラットフォームロゴ",
+      "logoDescription": "このロゴはプラットフォーム全体で使用されます。対応形式：PNG、JPG、SVG。",
+      "noLogo": "ロゴなし",
+      "logoDimensions": "推奨：512x512ピクセル",
+      "selectLogo": "ロゴを選択",
+      "changeLogo": "ロゴを変更",
+      "selectedFile": "選択されたファイル",
+      "specifications": "仕様：",
+      "maxFileSize": "最大サイズ：5MB",
+      "recommendedDimensions": "推奨寸法：512x512ピクセル",
+      "squareFormat": "最適な外観のために正方形フォーマットを推奨",
+      "activeModules": "アクティブなモジュール",
+      "save": "変更を保存",
+      "saved": "設定が保存されました！"
+    },
+    "sidebar": {
+      "settings": "プラットフォーム設定",
+      "clients": "顧客",
+      "affiliates": "アフィリエイト",
+      "invoices": "請求書"
+    },
+    "statuses": {
+      "active": "アクティブ",
+      "pending": "保留中",
+      "expired": "期限切れ",
+      "cancelled": "キャンセル済み"
+    },
+    "whiteLabel": {
+      "title": "ホワイトラベルプレミアム",
+      "description": "ホワイトラベル機能（カスタムロゴ）はプレミアムプランでのみ利用可能です。ブランドでプラットフォームをカスタマイズし、プロフェッショナルな存在感を実現します。",
+      "benefits": "プレミアムの利点：",
+      "benefit1": "すべてのセクションでカスタムロゴ",
+      "benefit2": "完全なプラットフォームブランディング",
+      "benefit3": "独自のドメイン名",
+      "benefit4": "カスタムカラーとスタイル",
+      "benefit5": "顧客信頼の向上",
+      "contactSupport": "アップグレードについてサポートに連絡"
+    }
+  },
+  "admin": {
+    "title": "管理パネル",
+    "dashboard": {
+      "title": "ダッシュボード",
+      "totalClients": "総顧客数",
+      "activeClients": "アクティブな顧客",
+      "clientsList": "顧客リスト"
+    }
+  }
+}
